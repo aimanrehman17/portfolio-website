@@ -8,6 +8,13 @@ pipeline {
     }
     
     stages {
+
+        stage('Clean Workspace') {
+            steps {
+                deleteDir()
+            }
+        }
+
         stage('Code Pull') {
             steps {
                 echo "Pulling code from GitHub..."
