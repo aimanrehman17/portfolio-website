@@ -29,7 +29,7 @@ spec:
     spec:
       containers:
       - name: portfolio-website
-        image: aimanrehman/portfolio-website:latest
+        image: aimanrehman17/portfolio-website:latest
         imagePullPolicy: Always
         
         ports:
